@@ -1,0 +1,96 @@
+{
+ "drawing": "Consoles/1990-1999/94064 - WBZ Boston/1994 - 94064-04-008 - WBZ BOSTON HOST TURRET LAYOUT - DRN DRG - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/ea99f494ff6497cb.svg",
+ "sheet": {
+  "number": "D 94064-04-008",
+  "title": "WBZ BOSTON / HOST TURRET / LAYOUT",
+  "dtype": "04",
+  "type": "layout",
+  "size": "D",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1295],
+  "mm": [863.6, 559.2],
+  "mm_per_px": 0.4318
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [125.7, 14.7, 848.1, 392.9],
+ "outlines": {
+  "line": {"rings": 203, "straight": {"n": 1578, "mm": 13880.1}, "curved": {"n": 348, "mm": 1077.9}},
+  "text": {"rings": 130, "straight": {"n": 809, "mm": 1832.6}, "curved": {"n": 230, "mm": 629.4}},
+  "tb": {"rings": 15, "straight": {"n": 127, "mm": 307.8}, "curved": {"n": 31, "mm": 71.1}}
+ },
+ "circles": [
+  {"c": [375.3, 292.6], "r": 9.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [339.7, 292.6], "r": 9.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [496.1, 328.1], "r": 6.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [496.1, 328.1], "r": 4.7, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [496.2, 328.1], "r": 3.6, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [317.8, 292.6], "r": 3.3, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7}
+ ],
+ "boxes": [
+  {"mm": [180.5, 263.8, 423.2, 392.9], "w": 242.7, "h": 129.1, "from": "ring"},
+  {"mm": [472.0, 263.8, 524.2, 392.9], "w": 52.2, "h": 129.1, "from": "ring"},
+  {"mm": [182.2, 267.7, 255.2, 389.1], "w": 73.0, "h": 121.3, "from": "ring"},
+  {"mm": [255.6, 267.7, 307.0, 389.1], "w": 51.4, "h": 121.3, "from": "ring"},
+  {"mm": [307.4, 267.7, 421.0, 389.1], "w": 113.6, "h": 121.3, "from": "ring"},
+  {"mm": [474.1, 267.7, 519.9, 389.1], "w": 45.8, "h": 121.3, "from": "ring"},
+  {"mm": [262.1, 290.6, 286.3, 365.3], "w": 24.2, "h": 74.7, "from": "ring"},
+  {"mm": [410.2, 356.7, 414.1, 362.5], "w": 3.9, "h": 5.8, "from": "ring"},
+  {"mm": [291.0, 357.1, 294.2, 360.1], "w": 3.1, "h": 3.0, "from": "ring"},
+  {"mm": [291.0, 311.3, 294.1, 314.4], "w": 3.0, "h": 3.0, "from": "ring"},
+  {"mm": [327.3, 280.2, 352.3, 304.9], "w": 25.0, "h": 24.6, "from": "ring"},
+  {"mm": [362.7, 280.2, 387.8, 304.9], "w": 25.0, "h": 24.6, "from": "ring"},
+  {"mm": [300.5, 229.3, 303.6, 231.7], "w": 3.0, "h": 2.4, "from": "ring"},
+  {"mm": [129.5, 55.3, 250.9, 138.6], "w": 121.3, "h": 83.3, "from": "ring"},
+  {"mm": [740.0, 71.2, 751.8, 76.9], "w": 11.8, "h": 5.6, "from": "ring", "words": ["ISSUE DATEA"], "in_title_block": true},
+  {"mm": [752.2, 71.2, 836.8, 76.9], "w": 84.6, "h": 5.6, "from": "ring", "in_title_block": true},
+  {"mm": [697.4, 53.1, 847.2, 70.9], "w": 149.8, "h": 17.8, "from": "ring", "words": ["WARD-BECK SYSTEMS", "WBS"], "in_title_block": true},
+  {"mm": [697.4, 47.1, 731.9, 52.7], "w": 34.5, "h": 5.6, "from": "ring", "in_title_block": true},
+  {"mm": [732.8, 27.3, 846.8, 52.7], "w": 114.0, "h": 25.4, "from": "ring", "words": ["WBZ BOSTON", "HOST", "TURRET", "AYOUT"]},
+  {"mm": [697.4, 40.6, 731.9, 46.2], "w": 34.5, "h": 5.6, "from": "ring"},
+  {"mm": [697.8, 41.8, 699.9, 45.3], "w": 2.2, "h": 3.6, "from": "ring"},
+  {"mm": [697.8, 35.7, 702.5, 38.9], "w": 4.7, "h": 3.1, "from": "ring"},
+  {"mm": [292.8, 34.5, 295.0, 37.6], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [697.4, 27.6, 731.9, 33.7], "w": 34.5, "h": 6.0, "from": "ring"},
+  {"mm": [697.4, 14.8, 715.1, 27.2], "w": 17.7, "h": 12.4, "from": "ring", "words": ["SCALL", "NTS"]},
+  {"mm": [715.5, 21.6, 750.5, 27.2], "w": 35.0, "h": 5.6, "from": "ring"},
+  {"mm": [750.9, 15.1, 761.3, 27.2], "w": 10.4, "h": 12.1, "from": "ring"},
+  {"mm": [761.7, 15.1, 831.2, 27.2], "w": 69.5, "h": 12.1, "from": "ring", "words": ["94064-04-008"]},
+  {"mm": [716.4, 22.5, 718.5, 25.9], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [715.5, 15.1, 750.5, 21.2], "w": 35.0, "h": 6.0, "from": "ring", "words": ["COCE;"]}
+ ],
+ "text": {
+  "words": 16,
+  "lines": [
+   {"mm": [728.0, 69.5, 753.1, 76.2], "text": "ISSUE DATEA"},
+   {"mm": [707.7, 57.9, 740.1, 65.5], "text": "WBS"},
+   {"mm": [753.9, 57.9, 841.6, 67.5], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [766.0, 43.6, 813.5, 52.2], "text": "WBZ BOSTON"},
+   {"mm": [174.4, 30.7, 209.0, 38.3], "text": "REAR MEW"},
+   {"mm": [237.5, 34.5, 250.4, 38.9], "text": "CRIE"},
+   {"mm": [444.3, 30.7, 475.4, 37.4], "text": "SIdE VEW"},
+   {"mm": [763.9, 36.3, 814.4, 43.9], "text": "HOST TURRET"},
+   {"mm": [779.0, 28.5, 803.6, 37.1], "text": "AYOUT"},
+   {"mm": [697.8, 15.5, 727.6, 23.2], "text": "NTS COCE;"},
+   {"mm": [699.5, 22.5, 712.5, 26.8], "text": "SCALL"},
+   {"mm": [771.2, 16.8, 827.3, 25.5], "text": "94064-04-008"}
+  ]
+ },
+ "title_block": {
+  "mm": [690.4, 46.6, 858.8, 87.3],
+  "from": "title-block words (training set)",
+  "text": ["ISSUE DATEA", "WBS", "WARD-BECK SYSTEMS", "WBZ BOSTON"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout D 94064-04-008, size D 864 × 559 mm, 2000 × 1295 px traced (0.432 mm/px)",
+  "- **Ink extent:** 126–848 mm across, 15–393 mm up",
+  "- **Outlines:** line 203 rings, 1,578 straight (13,880 mm) / 348 curved (1,078 mm); text 130 rings, 809 straight (1,833 mm) / 230 curved (629 mm); tb 15 rings, 127 straight (308 mm) / 31 curved (71.1 mm)",
+  "- **Circles and arcs:** 6 circles, 0 arcs; largest r 9.0 @ (375.3, 292.6), r 9.0 @ (339.7, 292.6), r 6.6 @ (496.1, 328.1), r 4.7 @ (496.1, 328.1)",
+  "- **Closed boxes:** 30 (4 in the title block); named: WBZ BOSTON HOST TURRET AYOUT; SCALL NTS; 94064-04-008; COCE;",
+  "- **Words (OCR):** 16 in 12 lines: ISSUE DATEA · WBS · WARD-BECK SYSTEMS · WBZ BOSTON · REAR MEW · CRIE · SIdE VEW · HOST TURRET · AYOUT · NTS COCE; · SCALL · 94064-04-008",
+  "- **Title block:** (690, 47)–(859, 87) mm: ISSUE DATEA · WBS · WARD-BECK SYSTEMS · WBZ BOSTON"
+ ]
+}
